@@ -38,16 +38,10 @@ A React-based web application that allows users to search GitHub profiles, view 
 
 ## What I'd Improve With More Time
 
-- **Component Organization**: Split the monolithic `App.jsx` into smaller, reusable components (UserProfile, RepoCard, WatchlistItem, StatsPanel, etc.) for better maintainability and testing.
-- **Error Boundary**: Implement React Error Boundary to handle unexpected errors gracefully and provide fallback UI.
-- **Loading Skeletons**: Add skeleton loading states for better UX while data is being fetched instead of a simple spinner.
-- **Pagination**: Add pagination for repositories to show more than 5 repos, with lazy loading for better performance.
-- **Advanced Search**: Add filters for search (by location, language, etc.) and sort options for watchlist.
-- **Export/Import**: Add functionality to export watchlist to JSON and import from JSON for backup/restore.
-- **Unit Tests**: Add Jest/Vitest tests for critical functions and components to ensure reliability.
-- **TypeScript**: Migrate to TypeScript for better type safety and developer experience.
-- **API Rate Limiting**: Implement caching strategy to reduce API calls and handle rate limits more gracefully.
-- **Accessibility**: Improve ARIA labels, keyboard navigation, and screen reader support for better accessibility.
+-Split monolithic App.jsx into smaller reusable components for better maintainability
+-Add loading skeletons and pagination for better UX
+-Implement unit tests and TypeScript for reliability
+-Add export/import functionality for watchlist backup
 
 ## What I Got Stuck On
 
